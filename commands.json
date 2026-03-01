@@ -1,0 +1,38 @@
+[
+  {
+    "name": "alerts",
+    "file": "src/commands/alerts.js"
+  },
+  {
+    "name": "help",
+    "file": "src/commands/help.js"
+  },
+  {
+    "name": "price",
+    "file": "src/commands/price.js"
+  },
+  {
+    "name": "removealert",
+    "file": "src/commands/removealert.js"
+  },
+  {
+    "name": "setalert",
+    "file": "src/commands/setalert.js"
+  },
+  {
+    "name": "setcurrency",
+    "file": "src/commands/setcurrency.js"
+  },
+  {
+    "name": "start",
+    "file": "src/commands/start.js"
+  },
+  {
+    "name": "unwatch",
+    "file": "src/commands/unwatch.js"
+  },
+  {
+    "name": "watch",
+    "file": "src/commands/watch.js"
+  }
+]
